@@ -66,7 +66,7 @@ print("My Webserver is running on http://127.0.0.1:8000")
 httpd.serve_forever()
 ```
 ## OUTPUT:
-<img width="1085" height="863" alt="image" src="https://github.com/user-attachments/assets/e9ddd43c-cf17-4c43-b7a3-0aa82b9d89fb" />
+
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/0a811cdb-a808-4871-a939-b9cb54d07028" />
 
 
